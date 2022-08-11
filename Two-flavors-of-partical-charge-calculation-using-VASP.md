@@ -1,4 +1,4 @@
-## There are two flavors of partial charge calculations (a.k.a [Band decomposed charge densities](https://www.vasp.at/wiki/index.php/Band_decomposed_charge_densities))
+There are two flavors of partial charge calculations (a.k.a [Band decomposed charge densities](https://www.vasp.at/wiki/index.php/Band_decomposed_charge_densities))
 
 Think we'd like to plot the lone pair electron in CsPbX3 perovskites.
 
